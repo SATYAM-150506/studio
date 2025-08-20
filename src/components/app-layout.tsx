@@ -14,7 +14,7 @@ import {
   SidebarMenuButton,
   SidebarFooter,
 } from '@/components/ui/sidebar';
-import { Home, TestTubeDiagonal, ShoppingCart, Bot, Settings, LogOut } from 'lucide-react';
+import { Home, TestTubeDiagonal, ShoppingCart, Bot, Settings, LogOut, Tractor, Users } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 
@@ -23,6 +23,8 @@ const navLinks = [
   { href: '/diagnose', label: 'Diagnose', icon: <TestTubeDiagonal /> },
   { href: '/sell', label: 'Sell', icon: <ShoppingCart /> },
   { href: '/recommend', label: 'Recommend', icon: <Bot /> },
+  { href: '/rent', label: 'Rent', icon: <Tractor /> },
+  { href: '/community', label: 'Community', icon: <Users /> },
 ];
 
 export function AppLayout({ children }: { children: React.ReactNode }) {

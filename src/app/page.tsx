@@ -29,14 +29,14 @@ const services = [
   {
     title: 'Rent Equipment',
     description: 'Browse and rent farming equipment from local owners.',
-    href: '#',
+    href: '/rent',
     icon: <Tractor className="w-8 h-8 text-white" />,
     className: 'bg-primary hover:bg-teal-800',
   },
   {
     title: 'Join Community',
     description: 'Connect with fellow farmers and share knowledge.',
-    href: '#',
+    href: '/community',
     icon: <Users className="w-8 h-8 text-white" />,
     className: 'bg-teal-900 hover:bg-teal-950',
   },

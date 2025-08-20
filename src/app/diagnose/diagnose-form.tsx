@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { diagnoseCropDisease, type DiagnoseCropDiseaseOutput } from '@/ai/flows/diagnose-crop-disease';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-import { UploadCloud, Lightbulb, Shield, Syringe, Sparkles, Loader2, AlertCircle } from 'lucide-react';
+import { UploadCloud, Lightbulb, Shield, Syringe, Sparkles, Loader2, AlertCircle, TestTubeDiagonal } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
 const toBase64 = (file: File): Promise<string> =>
